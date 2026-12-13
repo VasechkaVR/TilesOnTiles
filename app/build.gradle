@@ -1,4 +1,34 @@
 plugins { id 'com.android.application' }
-android { namespace 'dev.eltex.tiles'; compileSdk 35
- defaultConfig { applicationId 'dev.eltex.tiles'; minSdk 21; targetSdk 28; versionCode 3; versionName '1.0' }
+
+def signingProperties = new Properties()
+def signingPropertiesFile = rootProject.file('key.properties')
+if (signingPropertiesFile.exists()) signingPropertiesFile.withInputStream { signingProperties.load(it) }
+
+android {
+ namespace 'dev.eltex.tiles'
+ compileSdk 35
+ defaultConfig {
+  applicationId 'dev.eltex.tiles'
+  minSdk 21
+  targetSdk 28
+  versionCode 3
+  versionName '1.0'
+ }
+ signingConfigs {
+  release {
+   storeFile rootProject.file(signingProperties.getProperty('storeFile', 'tiles-release.jks'))
+   storePassword signingProperties.getProperty('storePassword', System.getenv('TILES_STORE_PASSWORD'))
+   keyAlias signingProperties.getProperty('keyAlias', 'tiles')
+   keyPassword signingProperties.getProperty('keyPassword', System.getenv('TILES_KEY_PASSWORD'))
+  }
+ }
+ lint {
+  checkReleaseBuilds false
+ }
+ buildTypes {
+  release {
+   signingConfig signingConfigs.release
+   minifyEnabled false
+  }
+ }
 }

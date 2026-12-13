@@ -2,5 +2,9 @@
 build/
 app/build/
 local.properties
+key.properties
+tiles-release.jks
+*.jks
+*.keystore
 *.iml
 .idea/
