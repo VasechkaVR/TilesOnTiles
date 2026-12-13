@@ -1,6 +1,6 @@
 # TilesOnTiles — Android TV launcher
 
-**TilesOnTiles 2.0** is a customizable launcher for Android TV and set-top boxes, designed for remote-control navigation and a 4×4 home-screen grid.
+**TilesOnTiles** is a customizable launcher for Android TV and set-top boxes, designed for remote-control navigation and a 4×4 home-screen grid.
 
 ## Features
 
@@ -28,3 +28,4 @@ Install the debug APK using `adb install -r app/build/outputs/apk/debug/app-debu
 ## Project
 
 Package: `dev.eltex.tiles` · Minimum Android: API 21 · Target Android: API 28
+Fully Vibecoded And it wouldn't run on anything except the Eltex NV 711 WAC!!!
