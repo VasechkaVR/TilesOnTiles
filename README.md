@@ -1,7 +1,6 @@
 # TilesOnTiles — Android TV launcher
 
-![Uploading TilesOnTiles_512.png…]()
-
+<img width="512" height="512" alt="TilesOnTiles_512" src="https://github.com/user-attachments/assets/644953e3-7add-4ce2-9a56-37e1191dc879" />
 
 **TilesOnTiles** is a customizable launcher for Android TV and set-top boxes, designed for remote-control navigation and a 4×4 home-screen grid.
 
