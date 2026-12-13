@@ -2,6 +2,8 @@
 
 **TilesOnTiles** is a customizable launcher for Android TV and set-top boxes, designed for remote-control navigation and a 4×4 home-screen grid.
 
+<img width="1280" height="720" alt="eltex_screen" src="https://github.com/user-attachments/assets/37d26d80-8d71-40a5-a187-539feaec72e1" />
+
 ## Features
 
 - 4×4 tile layout with adjustable spacing (8, 18 or 32 px), app shortcuts and explicitly empty “air” slots.
