@@ -1,4 +1,4 @@
 plugins { id 'com.android.application' }
 android { namespace 'dev.eltex.tiles'; compileSdk 35
- defaultConfig { applicationId 'dev.eltex.tiles'; minSdk 21; targetSdk 28; versionCode 2; versionName '2.0' }
+ defaultConfig { applicationId 'dev.eltex.tiles'; minSdk 21; targetSdk 28; versionCode 3; versionName '1.0' }
 }
