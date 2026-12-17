@@ -19,6 +19,20 @@ A colourful, remote-first Android TV launcher built around live tiles, expressiv
 
 TilesOnTiles combines the bold, glanceable tile layout of Windows Phone with the colour, motion and personalisation of Material You 3. Version 2.0 focuses on comfortable D-pad navigation and hands-on home-screen customisation for Android TV.
 
+## Screenshots
+
+| Home screen | Slide-out settings |
+|:--:|:--:|
+| ![TilesOnTiles home screen](docs/screenshots/home.jpg) | ![TilesOnTiles settings panel](docs/screenshots/settings.jpg) |
+
+| Colour palettes | Focus styles |
+|:--:|:--:|
+| ![Palette selector](docs/screenshots/palettes.jpg) | ![Focus style selector](docs/screenshots/focus-styles.jpg) |
+
+| Widget panel options |
+|:--:|
+| ![Widget panel settings](docs/screenshots/widget-panel.jpg) |
+
 ## What's new in 2.0
 
 ### Settings & navigation
