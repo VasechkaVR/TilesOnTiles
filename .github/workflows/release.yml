@@ -22,9 +22,6 @@ jobs:
           distribution: temurin
           java-version: '21'
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
-
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
@@ -42,5 +39,5 @@ jobs:
           name: TilesOnTiles ${{ github.ref_name }}
           files: TilesOnTiles-${{ github.ref_name }}.apk
           body: |
-            Крупное обновление: новый UI настроек (Material You 3 + Windows Phone), 8-секционное меню редактирования плиток, перетаскивание по сетке, кастомные BeanShell-виджеты, 12+ палитр с Circular Reveal, кадрирование фото-рамок и новые анимации фокуса.
+            Обновление TilesOnTiles v2.0: убраны периферийные значки USB/геймпадов; рядом с локальным IP показывается щит при активном VPN. Волновая анимация восстановлена, третий стиль фокуса — анимированные тире по контуру.
           generate_release_notes: true
