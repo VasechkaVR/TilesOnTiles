@@ -34,11 +34,13 @@ jobs:
         run: gradle assembleDebug
 
       - name: Prepare release asset
-        run: cp app/build/outputs/apk/debug/app-debug.apk TilesOnTiles-v1.0.apk
+        run: cp app/build/outputs/apk/debug/app-debug.apk TilesOnTiles-${{ github.ref_name }}.apk
 
       - name: Publish GitHub Release
         uses: softprops/action-gh-release@v2
         with:
-          name: TilesOnTiles v1.0
-          files: TilesOnTiles-v1.0.apk
+          name: TilesOnTiles ${{ github.ref_name }}
+          files: TilesOnTiles-${{ github.ref_name }}.apk
+          body: |
+            Крупное обновление: новый UI настроек (Material You 3 + Windows Phone), 8-секционное меню редактирования плиток, перетаскивание по сетке, кастомные BeanShell-виджеты, 12+ палитр с Circular Reveal, кадрирование фото-рамок и новые анимации фокуса.
           generate_release_notes: true

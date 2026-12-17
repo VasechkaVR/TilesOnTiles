@@ -1,33 +1,74 @@
-# TilesOnTiles — Android TV launcher
+<div align="center">
 
-<img width="512" height="512" alt="TilesOnTiles_512" src="https://github.com/user-attachments/assets/644953e3-7add-4ce2-9a56-37e1191dc879" />
+# TilesOnTiles v2.0
+### Windows Phone & Material You 3 Launcher for Android TV
 
-**TilesOnTiles** is a customizable launcher for Android TV and set-top boxes, designed for remote-control navigation and a 4×4 home-screen grid.
+A colourful, remote-first Android TV launcher built around live tiles, expressive themes and customisable widgets.
 
-## Features
+[![Release](https://img.shields.io/badge/release-v2.0-7857ff)](https://github.com/VasechkaVR/TilesOnTiles/releases/tag/v2.0)
+[![Platform](https://img.shields.io/badge/platform-Android%20TV-3ddc84)](https://www.android.com/tv/)
+[![Language](https://img.shields.io/badge/languages-RU%20%2F%20EN-blue)](https://github.com/VasechkaVR/TilesOnTiles)
 
-- 4×4 tile layout with adjustable spacing (8, 18 or 32 px), app shortcuts and explicitly empty “air” slots.
-- Tile editing with directional movement, resizing and removal; add apps from launcher activities.
-- Photo tiles with heart, star and flower frames, image selection and fullscreen viewing.
-- Five color palettes: Orange Sunset, Deep Space, Emerald Forest, Ruby Neon and Graphite.
-- On-screen time, RAM and CPU widgets, Wi-Fi/IP status, weather and connected USB/gamepad indicators.
-- Full-screen landscape interface intended for D-pad and mouse/touch input.
+**Author: [VasechkaVR](https://github.com/VasechkaVR)** · **Official repository: [github.com/VasechkaVR/TilesOnTiles](https://github.com/VasechkaVR/TilesOnTiles)**
 
-## Build
+</div>
 
-Requirements: Android SDK, JDK 21 and Android Gradle Plugin configured in the environment.
+---
 
-```sh
-./gradlew assembleDebug
+## About
+
+TilesOnTiles combines the bold, glanceable tile layout of Windows Phone with the colour, motion and personalisation of Material You 3. Version 2.0 focuses on comfortable D-pad navigation and hands-on home-screen customisation for Android TV.
+
+## What's new in 2.0
+
+### Settings & navigation
+- A redesigned, slide-out settings panel inspired by Material You 3 and Windows Phone.
+- D-pad-friendly controls and a configurable interface language (Russian / English).
+- Adjustable interface text scale.
+
+### Tile editing
+- An eight-section radial size/action menu centred on the selected tile.
+- Interactive tile dragging on a 4×4 grid, with collision checks and neighbour shifting. Invalid moves are rejected; changes can be saved or cancelled.
+- Configure tile width and height with TV-remote controls.
+
+### Colour & atmosphere
+- 12+ colour palettes, each with shade previews.
+- Automatic contrasting text colours for readability.
+- Animated Circular Reveal when changing themes.
+- A softly animated, multi-point radial background glow.
+
+### Widget panel & custom widgets
+- Configurable widget-panel position (left, right, top or bottom), shape and content.
+- Built-in system widgets and support for custom Java/BeanShell (`.bsh`) canvas widgets.
+- Read the [Widget SDK guide](WIDGET_SDK_GUIDE.md) for the script interface and examples.
+
+> **Security:** custom Java and BeanShell widgets execute third-party code inside the launcher and may access device APIs. Only run scripts you trust. The guide describes the current interface and its limitations; it is not a security sandbox.
+
+### Photo tiles & focus animations
+- Add Heart, Star and Flower photo tiles; crop the image to the selected shape using the TV remote.
+- Flower tiles rotate continuously. Heart and Star tiles receive a contour outline.
+- Three focus styles: **Classic Frame**, **Wave**, and **Dash-by-Dash** (animated dashed perimeter).
+
+## Install
+
+Download the Android TV APK from [GitHub Releases](https://github.com/VasechkaVR/TilesOnTiles/releases) and install it on your device. The launcher is designed for remote/D-pad navigation.
+
+## Build from source
+
+Requirements: JDK 21, Android SDK (API 35), and Gradle 8.7.
+
+```bash
+gradle assembleDebug
 ```
 
-The debug APK is written to `app/build/outputs/apk/debug/app-debug.apk`.
+Debug APK output: `app/build/outputs/apk/debug/app-debug.apk`.
 
-## Installation
+## Documentation
 
-Install the debug APK using `adb install -r app/build/outputs/apk/debug/app-debug.apk`, or transfer it to a compatible device using your preferred deployment method.
+- [Widget SDK guide](WIDGET_SDK_GUIDE.md)
+- [Releases](https://github.com/VasechkaVR/TilesOnTiles/releases)
+- [Issues](https://github.com/VasechkaVR/TilesOnTiles/issues)
 
-## Project
+## Credits
 
-Package: `dev.eltex.tiles` · Minimum Android: API 21 · Target Android: API 28
-Fully Vibecoded And it wouldn't run on anything except the Eltex NV 711 WAC!!!
+Created by **[VasechkaVR](https://github.com/VasechkaVR)**.
