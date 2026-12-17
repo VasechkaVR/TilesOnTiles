@@ -36,6 +36,8 @@ TilesOnTiles combines the bold, glanceable tile layout of Windows Phone with the
 - Automatic contrasting text colours for readability.
 - Animated Circular Reveal when changing themes.
 - A softly animated, multi-point radial background glow.
+- A compact local-network / LAN IP indicator; connected USB drives, mice, gamepads and other peripherals are not displayed as status badges.
+- A shield icon appears beside the LAN/IP indicator only while Android reports an active VPN transport.
 
 ### Widget panel & custom widgets
 - Configurable widget-panel position (left, right, top or bottom), shape and content.
@@ -47,7 +49,7 @@ TilesOnTiles combines the bold, glanceable tile layout of Windows Phone with the
 ### Photo tiles & focus animations
 - Add Heart, Star and Flower photo tiles; crop the image to the selected shape using the TV remote.
 - Flower tiles rotate continuously. Heart and Star tiles receive a contour outline.
-- Three focus styles: **Classic Frame**, **Wave**, and **Dash-by-Dash** (animated dashed perimeter).
+- Three focus styles: **Classic Frame**, **Wave** (animated sinusoidal outline), and **Dash-by-Dash** (animated dashed perimeter).
 
 ## Install
 
