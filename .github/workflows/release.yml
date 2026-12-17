@@ -2,9 +2,19 @@ name: Android release
 
 on:
   push:
-    tags:
-      - 'v*'
+    branches:
+      - main
+    paths:
+      - 'README.md'
+      - 'RELEASE_NOTES_v2.0.md'
+      - 'docs/screenshots/**'
+      - '.github/workflows/release.yml'
   workflow_dispatch:
+    inputs:
+      release_tag:
+        description: Release tag to update
+        required: false
+        default: v2.0
 
 permissions:
   contents: write
@@ -16,20 +26,23 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Download prebuilt APK
+      - name: Download release notes and screenshots
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: release-docs
+
+      - name: Download release APK
         uses: actions/checkout@v4
         with:
           ref: release-assets/v2.0
           path: release-assets
 
-      - name: Prepare release asset
-        run: cp release-assets/TilesOnTiles-v2.0.apk TilesOnTiles-${{ github.ref_name }}.apk
-
       - name: Publish GitHub Release
         uses: softprops/action-gh-release@v2
         with:
-          name: TilesOnTiles ${{ github.ref_name }}
-          files: TilesOnTiles-${{ github.ref_name }}.apk
-          body: |
-            Обновление TilesOnTiles v2.0: убраны периферийные значки USB/геймпадов; рядом с локальным IP показывается щит при активном VPN. Волновая анимация восстановлена, третий стиль фокуса — анимированные тире по контуру.
-          generate_release_notes: true
+          tag_name: ${{ github.event.inputs.release_tag || 'v2.0' }}
+          name: TilesOnTiles ${{ github.event.inputs.release_tag || 'v2.0' }}
+          files: release-assets/TilesOnTiles-v2.0.apk
+          body_path: release-docs/RELEASE_NOTES_v2.0.md
+          generate_release_notes: false
