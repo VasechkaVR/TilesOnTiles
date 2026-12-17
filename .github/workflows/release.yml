@@ -27,11 +27,14 @@ jobs:
         with:
           gradle-version: '8.7'
 
-      - name: Build debug APK
-        run: gradle assembleDebug
+      - name: Download prebuilt APK
+        uses: actions/checkout@v4
+        with:
+          ref: release-assets/v2.0
+          path: release-assets
 
       - name: Prepare release asset
-        run: cp app/build/outputs/apk/debug/app-debug.apk TilesOnTiles-${{ github.ref_name }}.apk
+        run: cp release-assets/TilesOnTiles-v2.0.apk TilesOnTiles-${{ github.ref_name }}.apk
 
       - name: Publish GitHub Release
         uses: softprops/action-gh-release@v2
